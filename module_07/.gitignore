@@ -1,0 +1,5 @@
+# Python bytecode cache directories
+__pycache__/
+
+# mypy cache directory
+.mypy_cache/
